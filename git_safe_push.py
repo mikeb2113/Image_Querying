@@ -14,6 +14,7 @@ def run(cmd, check=True, quiet=False):
     return subprocess.run(cmd, check=check, stdout=stdout, stderr=stderr)
 
 def ensure_repo():
+    REPO_URL = 'https://github.com/mikeb2113/Image_Querying'
     # If we're in a parent folder and a clone exists under repo_clone/, hop into it.
     if not os.path.exists(".git") and os.path.isdir("repo_clone") and os.path.exists("repo_clone/.git"):
         os.chdir("repo_clone")
